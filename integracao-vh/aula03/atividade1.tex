@@ -1,0 +1,158 @@
+\documentclass[12pt,a4paper]{article}
+
+% Codificação e idioma
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+
+% Formatação
+\usepackage[margin=2.5cm,top=3cm,bottom=2cm]{geometry}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{titlesec}
+
+% Gráficos e tabelas
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+
+% Links
+\usepackage{hyperref}
+
+\onehalfspacing
+
+\begin{document}
+
+\begin{titlepage}
+\centering
+
+{\Huge\bfseries Projeto de Automação Industrial\par}
+\vspace{0.5cm}
+{\LARGE Sistema Inteligente para Produção de Bebidas\par}
+\vspace{1cm}
+{\Large Planta Industrial de Refrigerantes SmartDrink\par}
+
+\vspace{2cm}
+
+\begin{flushleft}
+\textbf{Disciplina:} Redes Industriais\
+\textbf{Professor:} Me. Deivison S. Takatu\
+\textbf{Data:} Março de 2026
+\end{flushleft}
+
+\vspace{2cm}
+
+\begin{flushright}
+\textbf{Aluno:} Felipe Marques\
+\textbf{Curso:} ADS\
+\textbf{Instituição:} SENAI
+\end{flushright}
+
+\vfill
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\section{Introdução}
+
+Este projeto apresenta uma proposta para modernização de uma indústria de bebidas, com foco na implementação de um sistema automatizado baseado em redes industriais.
+
+O objetivo é substituir processos manuais por um modelo integrado, permitindo controle em tempo real, maior eficiência produtiva e melhor qualidade final dos produtos.
+
+\section{Ambiente Industrial}
+
+\subsection{Processo Produtivo}
+
+A produção é dividida nas seguintes etapas:
+
+\begin{enumerate}
+\item Mistura de ingredientes
+\item Carbonatação
+\item Envase
+\item Rotulagem e embalagem
+\end{enumerate}
+
+\subsection{Desafios}
+
+\begin{itemize}
+\item Presença de umidade elevada
+\item Necessidade de alta precisão
+\item Sincronização entre máquinas
+\item Monitoramento contínuo
+\end{itemize}
+
+\section{Arquitetura Técnica}
+
+\subsection{Controladores (CLPs)}
+
+Foi adotado controle distribuído para garantir flexibilidade.
+
+\begin{longtable}{p{4cm}p{5cm}c c}
+\toprule
+Modelo & Características & Qtd & Valor (R$) \
+\midrule
+CLP Siemens S7 & Controle industrial robusto & 3 & 4.500 \
+\bottomrule
+\end{longtable}
+
+\subsection{Rede Industrial}
+
+Topologia em anel para garantir redundância e confiabilidade.
+
+\subsection{Sensores}
+
+\begin{itemize}
+\item Sensores de pressão
+\item Sensores de nível
+\item Sensores de temperatura
+\end{itemize}
+
+\section{Supervisão}
+
+Sistema SCADA para controle central e monitoramento em tempo real.
+
+\section{Investimento}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{p{6cm}p{4cm}}
+\toprule
+Categoria & Valor (R$) \
+\midrule
+Equipamentos & 80.000 \
+Infraestrutura & 30.000 \
+\midrule
+Total & 110.000 \
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Viabilidade}
+
+\subsection{Benefícios}
+
+\begin{itemize}
+\item Redução de desperdícios
+\item Aumento da produtividade
+\item Melhor qualidade
+\end{itemize}
+
+\subsection{Retorno}
+
+Payback estimado: 1 ano.
+
+\section{Arquitetura do Sistema}
+
+\begin{itemize}
+\item Nível de campo: sensores e atuadores
+\item Nível de controle: CLPs
+\item Nível de supervisão: SCADA
+\end{itemize}
+
+\section{Conclusão}
+
+A proposta demonstra que a automação industrial pode aumentar significativamente a eficiência da produção, garantindo maior competitividade e qualidade no mercado.
+
+\end{document}
